@@ -1,0 +1,21 @@
+[project]
+name = "flexfeeder"
+version = "0.1.0"
+description = "Coordination of flexible prosumers on a low-voltage feeder: value stacking, distributed optimisation, fairness and online feedback control"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "pandas>=2.2", "matplotlib>=3.9", "highspy>=1.8", "osqp>=1.0", "clarabel>=0.9", "networkx>=3.0"]
+
+[project.optional-dependencies]
+data = ["simbench>=1.6", "pandapower>=3.0"]
+test = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

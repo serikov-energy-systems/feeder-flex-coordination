@@ -1,0 +1,7 @@
+rule,curtailed_share,jain_delivered,worst_delivered,p10_delivered,binding_hours,seconds
+efficient,0.1419,0.95152,0.33304,0.52809,682,1.8629
+proportional,0.31147,0.99932,0.67914,0.67914,682,0.093951
+max-min,0.31147,0.99932,0.67914,0.67914,682,2.036
+proportional fair,0.15033,0.9647,0.5404,0.60525,682,5.6359
+raffle,0.29428,0.98766,0.54093,0.6277,682,1.6716
+efficient with memory,0.14879,0.96448,0.51919,0.5911,682,1.6765

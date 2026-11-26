@@ -1,0 +1,9 @@
+scheme,reserve,private_cost_eur,reserve_revenue_eur,reserve_kw_mean,unmet_ev_kwh,plan_steps_overvoltage,plan_steps_undervoltage,plan_steps_overload,activated_steps_overvoltage,activated_steps_undervoltage,activated_steps_overload,plan_max_vm,activated_max_vm,plan_max_loading,activated_max_loading,plan_min_vm,days
+none,True,-129.68,146.91,357.3,0,63,18,44,501,10,149,1.0915,1.111,4.1034,2.9636,0.79445,24
+none,False,-9.7689,0,0,0,96,27,78,96,27,78,1.0892,1.0892,4.165,4.165,0.79085,24
+central,True,-106.96,131.85,322.34,0,0,1,0,0,0,0,1.0434,1.0438,0.99909,0.93947,0.94979,24
+central,False,1.2128,0,0,0,0,3,0,0,3,0,1.0438,1.0438,1.0016,1.0016,0.94968,24
+"central, no reactive power",True,-88.145,117.97,290.07,0,0,0,0,0,0,0,1.0438,1.0438,0.99503,0.93962,0.94999,24
+"envelopes, equal share",True,-19.384,71.266,180.09,3.2816,0,0,7,0,0,0,1.043,1.043,1.2097,0.74602,0.96857,24
+"envelopes, largest total",True,80.588,59.345,144.93,58.999,0,1,3,0,0,0,1.0391,1.0404,1.1661,0.8361,0.94479,24
+"envelopes, transformer only",True,-89.677,127.48,314.55,3.2816,61,0,8,481,0,0,1.0589,1.0592,1.2097,0.91077,0.96857,24

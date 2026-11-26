@@ -1,0 +1,19 @@
+days,controller,cost,optimal_cost,regret,curtailed_kwh,violation_time,max_v,max_loading,path_variation_kw,regret_pct
+steady sunny,no control,0,4305.8,-4305.8,0,0.45312,1.0868,1.6061,481.83,-100
+steady sunny,optimum with perfect knowledge,4305.8,4305.8,-2.2737e-13,1123.3,0,1.047,0.99679,481.83,-5.2807e-15
+steady sunny,open loop on the previous step,5028.1,4305.8,722.31,1215,0.00625,1.0508,1.0072,481.83,16.775
+steady sunny,"feedback, 1 update per step",3896.5,4305.8,-409.23,1068.7,0.29375,1.0591,1.0975,481.83,-9.5041
+steady sunny,"feedback, 5 updates",4189.8,4305.8,-116.02,1108.6,0.15312,1.0544,1.0713,481.83,-2.6945
+steady sunny,"feedback, 20 updates",4292.1,4305.8,-13.67,1132.9,0.0625,1.0536,1.0504,481.83,-0.31749
+steady sunny,"feedback, 20 updates, slow prices",4184.7,4305.8,-121.11,1108,0.15563,1.0547,1.0722,481.83,-2.8128
+steady sunny,"feedback, 20 updates, fast prices",4328.3,4305.8,22.573,1139.3,0.0082813,1.0529,1.0471,481.83,0.52426
+steady sunny,"feedback, 20 updates, fast, margin",5875.5,4305.8,1569.7,1357,0,1.0484,0.9668,481.83,36.455
+changeable sunny,no control,0,2715.6,-2715.6,0,0.43438,1.0837,1.4967,445.45,-100
+changeable sunny,optimum with perfect knowledge,2715.6,2715.6,-1.1369e-13,843.65,0,1.047,0.99679,445.45,-4.1864e-15
+changeable sunny,open loop on the previous step,3260.9,2715.6,545.28,943.87,0.009375,1.0517,1.0342,445.45,20.08
+changeable sunny,"feedback, 1 update per step",2413.2,2715.6,-302.37,819.71,0.1875,1.0616,1.1594,445.45,-11.135
+changeable sunny,"feedback, 5 updates",2627.7,2715.6,-87.883,840.39,0.05625,1.0559,1.1191,445.45,-3.2362
+changeable sunny,"feedback, 20 updates",2691.8,2715.6,-23.774,844.98,0.012031,1.0548,1.1078,445.45,-0.87545
+changeable sunny,"feedback, 20 updates, slow prices",2623.3,2715.6,-92.348,839.91,0.056875,1.0562,1.1215,445.45,-3.4007
+changeable sunny,"feedback, 20 updates, fast prices",2713,2715.6,-2.5751,846.51,0.0076563,1.0545,1.1018,445.45,-0.094826
+changeable sunny,"feedback, 20 updates, fast, margin",3952.5,2715.6,1236.9,1080.9,0.00015625,1.0493,1.023,445.45,45.549
